@@ -1,8 +1,8 @@
 {
   "network": "testnet",
-  "updated_at": "2026-12-14T09:53:47Z",
+  "updated_at": "2026-12-16T04:44:02Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 242,
+  "count": 255,
   "miners": [
     {
       "name": "m01",
@@ -2982,6 +2982,66 @@
       "recommendedEscrowFlop": 1.25,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "p1",
+      "operator": "floppendish",
+      "miner": "5FmymFyVj86tUNZ5ZTzJTDhVNuQ5w9PryqY1mpxYTnQZhFz6",
+      "endpoint": "https://p1.floppinminer.live",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "modelHash": "0x6e77e1331380b195fda2be30243ccf9e6b6d65c991a22632e2fabc0011573c33",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "p2",
+      "operator": "floppendish",
+      "miner": "5CSb2FZiJDKDo9kW7Sbt5LeTr4seXGocgWF3jVSWEBbq2ARg",
+      "endpoint": "https://p2.floppinminer.live",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "p3",
+      "operator": "floppendish",
+      "miner": "5G1QjAzCLpvYF6BTMM4YjFPK5AgspbF3fWu9H9uu7iQUVzV7",
+      "endpoint": "https://p3.floppinminer.live",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct-fp8",
+      "modelHash": "0x272ed49f5488f15629805df7821140b3b1ad3917d6ccb008add3c65d0095dea9",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "p4",
+      "operator": "floppendish",
+      "miner": "5GpMZ696pKtmLaqdJj8CYoy1ospL4DfgHue1SMtuTZPemP38",
+      "endpoint": "https://p4.floppinminer.live",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "p5",
+      "operator": "floppendish",
+      "miner": "5GWv8BJzpircyJqF9LdVDvyFPwZmMUCbjLo4JPKJ6Qgq7ewV",
+      "endpoint": "https://p5.floppinminer.live",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "modelHash": "0x6e77e1331380b195fda2be30243ccf9e6b6d65c991a22632e2fabc0011573c33",
+      "minEscrowFlop": 0.000000020000000001,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
   "updated": "2026-12-13T16:06:36Z",
